@@ -1,0 +1,284 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Academia TechCode - Cursos de Programación</title>
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+</head>
+<body>
+    <!-- ============== A. NAVBAR ============== -->
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark sticky-top">
+        <div class="container-fluid">
+            <a class="navbar-brand fw-bold fs-4" href="#inicio">
+                💻 TechCode Academy
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto gap-3">
+                    <li class="nav-item">
+                        <a class="nav-link active" href="#inicio">Inicio</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#servicios">Cursos</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#contacto">Contacto</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- ============== B. SECCIÓN PRINCIPAL (HERO) ============== -->
+    <section id="inicio" class="py-5 bg-primary text-white">
+        <div class="container-fluid py-5">
+            <div class="row align-items-center justify-content-center">
+                <div class="col-12 col-md-8 text-center">
+                    <h1 class="display-4 fw-bold mb-4">Aprende Programación desde Cero</h1>
+                    <p class="lead mb-4">
+                        Encuentra cursos diseñados para desarrollar tus habilidades tecnológicas. Desde principiante hasta avanzado, con instructores expertos.
+                    </p>
+                    <div>
+                        <button class="btn btn-light btn-lg fw-bold" data-bs-toggle="modal" data-bs-target="#modalReserva">
+                            Solicitar Información
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============== C. SECCIÓN DE CONTENIDO (CARDS) ============== -->
+    <section id="servicios" class="bg-light py-5">
+        <div class="container">
+            <h2 class="text-center text-dark fw-bold mb-5 fs-1">Nuestros Cursos Destacados</h2>
+            <div class="row mt-5 g-4">
+                
+                <!-- Card 1: Python -->
+                <div class="col-12 col-sm-6 col-lg-4">
+                    <div class="card h-100 shadow-sm">
+                        <img src="https://images.unsplash.com/photo-1517694712202-14dd9538aa97?w=400&h=300" class="card-img-top" alt="Python">
+                        <div class="card-body">
+                            <h5 class="card-title text-primary fw-bold">Python para Principiantes</h5>
+                            <p class="card-text text-muted">
+                                Aprende los fundamentos de Python, la programación más accesible. Ideal para iniciarse en el mundo de la programación.
+                            </p>
+                            <button class="btn btn-primary w-100" data-bs-toggle="modal" data-bs-target="#modalPlato1">
+                                Ver Información
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Card 2: JavaScript -->
+                <div class="col-12 col-sm-6 col-lg-4">
+                    <div class="card h-100 shadow-sm">
+                        <img src="https://images.unsplash.com/photo-1633356122544-f134324ef6db?w=400&h=300" class="card-img-top" alt="JavaScript">
+                        <div class="card-body">
+                            <h5 class="card-title text-primary fw-bold">JavaScript Interactivo</h5>
+                            <p class="card-text text-muted">
+                                Domina JavaScript y crea aplicaciones web interactivas. Desde conceptos básicos hasta características avanzadas del lenguaje.
+                            </p>
+                            <button class="btn btn-primary w-100" data-bs-toggle="modal" data-bs-target="#modalPlato2">
+                                Ver Información
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Card 3: Diseño Web -->
+                <div class="col-12 col-sm-6 col-lg-4">
+                    <div class="card h-100 shadow-sm">
+                        <img src="https://images.unsplash.com/photo-1561070791-2526d30994b5?w=400&h=300" class="card-img-top" alt="Diseño Web">
+                        <div class="card-body">
+                            <h5 class="card-title text-primary fw-bold">Diseño Web Responsivo</h5>
+                            <p class="card-text text-muted">
+                                Crea sitios web modernos y responsivos con HTML, CSS y Bootstrap. Aprende a diseñar interfaces atractivas y funcionales.
+                            </p>
+                            <button class="btn btn-primary w-100" data-bs-toggle="modal" data-bs-target="#modalPlato3">
+                                Ver Información
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- ============== D. MODALES PARA INFORMACIÓN DE PLATOS ============== -->
+    
+    <!-- Modal Python -->
+    <div class="modal fade" id="modalPlato1" tabindex="-1" aria-labelledby="modalLabel1" aria-hidden="true">
+        <div class="modal-dialog modal-dialog-centered">
+            <div class="modal-content">
+                <div class="modal-header bg-primary text-white">
+                    <h5 class="modal-title" id="modalLabel1">Python para Principiantes</h5>
+                    <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body">
+                    <p><strong>Duración del curso:</strong> 8 semanas</p>
+                    <p><strong>Descripción:</strong></p>
+                    <p>Aprende los fundamentos de la programación en Python. Este curso cubre variables, funciones, estructuras de datos, y creación de programas funcionales. Perfecto para principiantes sin experiencia previa.</p>
+                    <p><strong>Modalidad:</strong> Presencial y en línea</p>
+                    <p><strong>Horario de clases:</strong> Martes y jueves, 19:00 - 21:00</p>
+                    <p class="text-center fw-bold text-primary">Precio: $199.99</p>
+                </div>
+                <div class="modal-footer">
+                    <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Cerrar</button>
+                    <button type="button" class="btn btn-primary">Inscribirse</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Modal JavaScript -->
+    <div class="modal fade" id="modalPlato2" tabindex="-1" aria-labelledby="modalLabel2" aria-hidden="true">
+        <div class="modal-dialog modal-dialog-centered">
+            <div class="modal-content">
+                <div class="modal-header bg-primary text-white">
+                    <h5 class="modal-title" id="modalLabel2">JavaScript Interactivo</h5>
+                    <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body">
+                    <p><strong>Duración del curso:</strong> 10 semanas</p>
+                    <p><strong>Descripción:</strong></p>
+                    <p>Domina JavaScript y crea aplicaciones web interactivas. Desde conceptos básicos hasta características avanzadas como async/await, programación orientada a objetos y manejo de APIs REST.</p>
+                    <p><strong>Modalidad:</strong> Presencial y en línea</p>
+                    <p><strong>Horario de clases:</strong> Lunes, miércoles y viernes, 18:00 - 20:00</p>
+                    <p class="text-center fw-bold text-primary">Precio: $249.99</p>
+                </div>
+                <div class="modal-footer">
+                    <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Cerrar</button>
+                    <button type="button" class="btn btn-primary">Inscribirse</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Modal Diseño Web -->
+    <div class="modal fade" id="modalPlato3" tabindex="-1" aria-labelledby="modalLabel3" aria-hidden="true">
+        <div class="modal-dialog modal-dialog-centered">
+            <div class="modal-content">
+                <div class="modal-header bg-primary text-white">
+                    <h5 class="modal-title" id="modalLabel3">Diseño Web Responsivo</h5>
+                    <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body">
+                    <p><strong>Duración del curso:</strong> 6 semanas</p>
+                    <p><strong>Descripción:</strong></p>
+                    <p>Aprende a crear sitios web modernos y responsivos con HTML5, CSS3 y Bootstrap. Diseña interfaces atractivas que se adapten a cualquier dispositivo, desde móviles hasta computadoras de escritorio.</p>
+                    <p><strong>Modalidad:</strong> Presencial y en línea</p>
+                    <p><strong>Horario de clases:</strong> Sábados, 10:00 - 13:00</p>
+                    <p class="text-center fw-bold text-primary">Precio: $179.99</p>
+                </div>
+                <div class="modal-footer">
+                    <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Cerrar</button>
+                    <button type="button" class="btn btn-primary">Inscribirse</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- ============== E & F. SECCIÓN DE CONTACTO Y FORMULARIO EN MODAL ============== -->
+    <section id="contacto" class="bg-light py-5">
+        <div class="container">
+            <h2 class="text-center text-dark fw-bold mb-5 fs-1">Solicita tu Inscripción</h2>
+            <div class="row mt-5">
+                <div class="col-12 col-md-6 mx-auto">
+                    <div class="card border-0 shadow">
+                        <div class="card-body text-center">
+                            <p class="text-muted mb-4">¿Interesado en aprender? Completa el formulario y nos pondremos en contacto para más información sobre disponibilidad e inscripción.</p>
+                            <button class="btn btn-primary btn-lg" data-bs-toggle="modal" data-bs-target="#modalContacto">
+                                Solicitar Información
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Modal Formulario de Inscripción -->
+    <div class="modal fade" id="modalContacto" tabindex="-1" aria-labelledby="modalContactoLabel" aria-hidden="true">
+        <div class="modal-dialog modal-lg modal-dialog-centered">
+            <div class="modal-content">
+                <div class="modal-header bg-primary text-white">
+                    <h5 class="modal-title" id="modalContactoLabel">Formulario de Inscripción</h5>
+                    <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div class="modal-body">
+                    <form>
+                        <!-- Nombre -->
+                        <div class="mb-3">
+                            <label for="nombre" class="form-label">Nombre Completo *</label>
+                            <input type="text" class="form-control" id="nombre" placeholder="Ingresa tu nombre" required>
+                        </div>
+
+                        <!-- Email -->
+                        <div class="mb-3">
+                            <label for="email" class="form-label">Correo Electrónico *</label>
+                            <input type="email" class="form-control" id="email" placeholder="tu@correo.com" required>
+                        </div>
+
+                        <!-- Select -->
+                        <div class="mb-3">
+                            <label for="asunto" class="form-label">Curso de Interés *</label>
+                            <select class="form-select" id="asunto" required>
+                                <option selected disabled value="">-- Selecciona un curso --</option>
+                                <option value="python">Python para Principiantes</option>
+                                <option value="javascript">JavaScript Interactivo</option>
+                                <option value="diseño">Diseño Web Responsivo</option>
+                                <option value="otro">Otro / Información general</option>
+                            </select>
+                        </div>
+
+                        <!-- Textarea -->
+                        <div class="mb-3">
+                            <label for="mensaje" class="form-label">Mensaje *</label>
+                            <textarea class="form-control" id="mensaje" rows="4" placeholder="Cuéntanos sobre tu experiencia en programación y qué esperas aprender..." required></textarea>
+                        </div>
+
+                        <!-- Checkbox -->
+                        <div class="mb-3 form-check">
+                            <input type="checkbox" class="form-check-input" id="terminos" required>
+                            <label class="form-check-label" for="terminos">
+                                Acepto los términos y condiciones y la política de privacidad *
+                            </label>
+                        </div>
+
+                        <!-- Checkbox adicional -->
+                        <div class="mb-3 form-check">
+                            <input type="checkbox" class="form-check-input" id="newsletter">
+                            <label class="form-check-label" for="newsletter">
+                                Deseo recibir promociones y ofertas especiales
+                            </label>
+                        </div>
+                    </form>
+                </div>
+                <div class="modal-footer">
+                    <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Cancelar</button>
+                    <button type="button" class="btn btn-primary">Enviar Solicitud de Inscripción</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="bg-dark text-white text-center py-5 mt-5">
+        <div class="container">
+            <p class="mb-2 fw-bold">💻 Academia TechCode</p>
+            <p class="text-end mb-2">Dirección: Avenida Tecnológica 456, Ciudad</p>
+            <p class="mb-0">Teléfono: +1 (555) 123-4567 | Email: info@techcodeacademy.com</p>
+            <p class="text-secondary mt-3">© 2026 TechCode Academy. Todos los derechos reservados.</p>
+        </div>
+    </footer>
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
